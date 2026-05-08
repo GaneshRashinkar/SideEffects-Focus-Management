@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SideEffectsFocusManagement</string>
+    <string name="unlocked_successfully">Unlocked successfully</string>
+    <string name="wrong_pin">Wrong Pin</string>
+    <string name="enter_pin">Enter Pin</string>
+</resources>
